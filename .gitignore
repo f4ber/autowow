@@ -10,7 +10,7 @@
 vendor/
 *.test
 *.out
-/autowow/
+/screenshots/
 
 # Editor/OS
 .vscode/
