@@ -1,0 +1,19 @@
+# Binaries
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Go
+/bin/
+/pkg/
+vendor/
+*.test
+*.out
+/autowow/
+
+# Editor/OS
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
